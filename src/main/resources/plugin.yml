@@ -1,0 +1,6 @@
+name: GeneFun
+version: '${version}'
+
+main: com.koole.geneFun.GeneFun
+api-version: '26.3'
+load: POSTWORLD
