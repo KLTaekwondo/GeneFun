@@ -21,3 +21,6 @@ Thumbs.db
 logs/
 run/
 *.log
+
+# Local test server
+server/

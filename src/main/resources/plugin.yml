@@ -4,3 +4,13 @@ version: '${version}'
 main: com.koole.geneFun.GeneFun
 api-version: '26.3'
 load: POSTWORLD
+
+commands:
+  genefun:
+    description: GeneFun 管理命令
+    usage: /genefun give <基因> [数量]
+    permission: genefun.admin
+
+permissions:
+  genefun.admin:
+    default: op
